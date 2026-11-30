@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Персонажи для мультфильмов и рекламы — кейс Анны Сысоевой</title>
+<link rel="icon" href="../img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=2">
+<meta name="description" content="Карты персонажей, созданные с помощью нейросетей: маскот для рекламного агентства в двух образах и вся семья героев свадебного мультфильма. Виды с трёх сторон, детали и эмоции.">
+<meta name="theme-color" content="#0e0c0a">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="case.css?v=2">
+<style>
+  .sheets { display: grid; gap: 28px; }
+  .sheets.c2 { grid-template-columns: repeat(2, 1fr); }
+  .sheets.c3 { grid-template-columns: repeat(3, 1fr); }
+  .sheets.c4 { grid-template-columns: repeat(4, 1fr); }
+  .sheet { margin: 0; }
+  .sheet button { display: block; width: 100%; padding: 0; border: 1px solid rgba(232, 200, 140, .18); border-radius: 18px; overflow: hidden; background: #1a1714; cursor: zoom-in; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .8); transition: transform .3s ease, border-color .3s ease; }
+  .sheet button:hover { transform: translateY(-3px); border-color: rgba(232, 200, 140, .45); }
+  .sheet img { display: block; width: 100%; height: auto; }
+  .sheet figcaption { margin-top: 12px; color: rgba(243, 236, 225, .6); font-size: 15px; line-height: 1.45; }
+  .sheet figcaption b { display: block; color: #f3ece1; font-weight: 500; }
+  .group-title { font-family: var(--serif, Georgia, serif); font-size: 24px; font-weight: 400; color: #f3ece1; margin: 44px 0 18px; }
+  .group-title:first-of-type { margin-top: 8px; }
+  .lb { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; padding: 24px; background: rgba(8, 7, 6, .94); cursor: zoom-out; }
+  .lb.open { display: flex; }
+  .lb img { max-width: 100%; max-height: 100%; border-radius: 12px; }
+  .lb-close { position: absolute; top: 16px; right: 20px; width: 44px; height: 44px; border: 0; background: none; color: #f3ece1; font-size: 34px; line-height: 1; cursor: pointer; }
+  @media (max-width: 900px) {
+    .sheets.c3, .sheets.c4 { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .sheets.c2 { grid-template-columns: 1fr; }
+    .sheets { gap: 18px; }
+    .sheet button { border-radius: 12px; }
+    .lb { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo gold" href="../" aria-label="На главную"><img src="../img/logo.svg?v=2" alt="АС" width="57" height="55"></a>
+  <a class="back" href="../#works">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    <span>Все работы</span>
+  </a>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker reveal">Кейс · Персонажи на ИИ</p>
+    <h1 class="reveal d1">Персонажи, <span class="gold">которых узнают в каждом кадре</span></h1>
+    <p class="lead reveal d2">Прежде чем снимать мультфильм или рекламу, я собираю карту каждого героя: вид спереди, сбоку и сзади, детали костюма и эмоции. По этой карте нейросеть рисует персонажа одинаково во всех сценах, а героя можно переодеть под новый сюжет без потери внешности.</p>
+    <dl class="meta reveal d3">
+      <div><dt>Что входит</dt><dd>Виды с трёх сторон, детали, эмоции</dd></div>
+      <div><dt>Героев</dt><dd>Маскот в 2 образах и 7 героев свадьбы</dd></div>
+      <div><dt>Стиль</dt><dd>3D-анимация</dd></div>
+      <div><dt>Где использую</dt><dd>Мультфильмы, реклама, серии для соцсетей</dd></div>
+    </dl>
+  </section>
+
+  <!-- Маскот -->
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 01</p><h2 class="h2">Маскот для 4ЦВЕТА</h2></div>
+      <p>Герой рекламных мультроликов агентства. Один персонаж в двух образах - пещерный человек и бариста: лицо, борода и характер остаются теми же, меняются только костюм и обстановка.</p>
+    </div>
+    <div class="sheets c2">
+      <figure class="sheet reveal">
+        <button type="button"><img src="../img/cases/chars/mascot-cave.jpg" alt="Карта персонажа: пещерный человек, виды с трёх сторон, детали и 9 эмоций" width="900" height="1350" loading="lazy"></button>
+        <figcaption><b>Образ 1. Пещерный человек</b>Виды героя, 4 детали костюма, 9 эмоций</figcaption>
+      </figure>
+      <figure class="sheet reveal d1">
+        <button type="button"><img src="../img/cases/chars/mascot-barista.jpg" alt="Карта персонажа: тот же герой в образе бариста, виды с трёх сторон, детали и 10 эмоций" width="900" height="1350" loading="lazy"></button>
+        <figcaption><b>Образ 2. Бариста</b>Тот же герой: фартук с логотипом, стаканчик, 10 эмоций</figcaption>
+      </figure>
+    </div>
+    <p class="reveal" style="margin-top:22px;color:rgba(243,236,225,.6)">Ролики с этим героем - на странице <a class="gold" href="cartoons.html">«Мультфильмы на ИИ»</a>.</p>
+  </section>
+
+  <!-- Свадьба -->
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 02</p><h2 class="h2">Герои свадебного мультфильма</h2></div>
+      <p>Для мультфильма «Яна и Максим» по фотографиям собрана вся семья: жених и невеста взрослыми и в детстве, мамы и папы. Так герои узнаются и в сценах из детства, и на свадьбе.</p>
+    </div>
+
+    <h3 class="group-title reveal">Невеста</h3>
+    <div class="sheets c3">
+      <figure class="sheet reveal"><button type="button"><img src="../img/cases/chars/bride-dress.jpg" alt="Невеста в свадебном платье, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Свадебный образ</b>Платье, фата и букет с трёх сторон</figcaption></figure>
+      <figure class="sheet reveal d1"><button type="button"><img src="../img/cases/chars/bride-casual.jpg" alt="Невеста в повседневном образе, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Повседневный образ</b>Для сцен знакомства</figcaption></figure>
+      <figure class="sheet reveal d2"><button type="button"><img src="../img/cases/chars/bride-emotions.jpg" alt="Невеста: 9 эмоций" width="900" height="1600" loading="lazy"></button><figcaption><b>Эмоции</b>9 состояний для крупных планов</figcaption></figure>
+      <figure class="sheet reveal"><button type="button"><img src="../img/cases/chars/bride-kid.jpg" alt="Невеста в детстве, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>В детстве</b>Та же героиня маленькой</figcaption></figure>
+      <figure class="sheet reveal d1"><button type="button"><img src="../img/cases/chars/bride-kid-emotions.jpg" alt="Невеста в детстве: 9 эмоций" width="900" height="1599" loading="lazy"></button><figcaption><b>Эмоции в детстве</b>9 состояний</figcaption></figure>
+    </div>
+
+    <h3 class="group-title reveal">Жених</h3>
+    <div class="sheets c4">
+      <figure class="sheet reveal"><button type="button"><img src="../img/cases/chars/groom-suit.jpg" alt="Жених в костюме, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Свадебный образ</b>Костюм, лицо в трёх ракурсах</figcaption></figure>
+      <figure class="sheet reveal d1"><button type="button"><img src="../img/cases/chars/groom-casual.jpg" alt="Жених в повседневном образе" width="900" height="1600" loading="lazy"></button><figcaption><b>Повседневный образ</b>Для сцен знакомства</figcaption></figure>
+      <figure class="sheet reveal d2"><button type="button"><img src="../img/cases/chars/groom-kid.jpg" alt="Жених в детстве, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>В детстве</b>Тот же герой маленьким</figcaption></figure>
+      <figure class="sheet reveal d3"><button type="button"><img src="../img/cases/chars/groom-kid-emotions.jpg" alt="Жених в детстве: 9 эмоций" width="900" height="1600" loading="lazy"></button><figcaption><b>Эмоции в детстве</b>9 состояний</figcaption></figure>
+    </div>
+
+    <h3 class="group-title reveal">Родители</h3>
+    <div class="sheets c3">
+      <figure class="sheet reveal"><button type="button"><img src="../img/cases/chars/mom-1.jpg" alt="Мама, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Мама</b></figcaption></figure>
+      <figure class="sheet reveal d1"><button type="button"><img src="../img/cases/chars/mom-2.jpg" alt="Вторая мама, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Мама</b>Праздничный образ</figcaption></figure>
+      <figure class="sheet reveal d2"><button type="button"><img src="../img/cases/chars/mom-2-home.jpg" alt="Та же мама в домашнем образе" width="900" height="1600" loading="lazy"></button><figcaption><b>Мама</b>Домашний образ</figcaption></figure>
+      <figure class="sheet reveal"><button type="button"><img src="../img/cases/chars/dad-1.jpg" alt="Папа в парадной форме, виды с разных сторон" width="900" height="1600" loading="lazy"></button><figcaption><b>Папа</b>Парадная форма</figcaption></figure>
+      <figure class="sheet reveal d1"><button type="button"><img src="../img/cases/chars/dad-2.jpg" alt="Папа, лицо в трёх ракурсах и полный рост" width="900" height="1600" loading="lazy"></button><figcaption><b>Папа</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 03</p><h2 class="h2">Как собираю персонажа</h2></div>
+    </div>
+    <ol class="flow">
+      <li class="step reveal">
+        <span class="step-n">01</span>
+        <div><h3>Образ</h3><p>Обсуждаем героя: характер, возраст, стиль. Для свадьбы берём фотографии, для бренда - ценности и тон.</p></div>
+        <div class="tools"><span class="tool me">Обсуждение</span></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-n">02</span>
+        <div><h3>Виды и детали</h3><p>Герой спереди, сбоку и сзади, отдельно - костюм и аксессуары. Согласуем до начала съёмки.</p></div>
+        <div class="tools"><span class="tool">ИИ</span><span class="tool me">Согласование</span></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-n">03</span>
+        <div><h3>Эмоции</h3><p>8-10 состояний для крупных планов: радость, удивление, хитрость, задумчивость.</p></div>
+        <div class="tools"><span class="tool">ИИ</span></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-n">04</span>
+        <div><h3>Сцены и ролики</h3><p>По карте герой одинаково выглядит во всех кадрах, его можно переодеть и перенести в новый сюжет.</p></div>
+        <div class="tools"><span class="tool">ИИ</span><span class="tool">Анимация</span></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="final">
+    <h2 class="reveal">Нужен свой <i class="gold">герой</i>?</h2>
+    <p class="reveal d1">Маскот для бренда, персонажи для мультфильма или серии в соцсетях. Напишите в Telegram - предложу образ.</p>
+    <div class="reveal d2">
+      <a class="btn" href="https://t.me/anna_sysoevaaa" target="_blank" rel="noopener">
+        Обсудить персонажа
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg>
+      </a>
+      <span class="more">или <a href="../#works">посмотреть другие работы</a></span>
+    </div>
+  </section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр карты персонажа">
+  <button class="lb-close" type="button" aria-label="Закрыть">×</button>
+  <img alt="">
+</div>
+
+<footer>
+  <a class="logo gold" href="../" aria-label="На главную"><img src="../img/logo.svg?v=2" alt="АС" width="57" height="55"></a>
+  <span>© <span id="year"></span> Анна Сысоева · Вайбкодер</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // просмотр карты на весь экран
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('.sheet button').forEach(b => b.addEventListener('click', () => {
+    const im = b.querySelector('img'); lbImg.src = im.src; lbImg.alt = im.alt; lb.classList.add('open');
+  }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>
