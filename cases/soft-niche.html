@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Упаковка эксперта мягкой ниши: стратегия и мини-приложение - кейс Анны Сысоевой</title>
+<link rel="icon" href="../img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=2">
+<meta name="description" content="Как превратить знания нумеролога в продукт: исследование рынка, позиционирование, воронка от Reels до консультации и прототип мини-приложения в Telegram. Подход для психологов, астрологов, коучей и других мягких ниш.">
+<meta name="theme-color" content="#0e0c0a">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="case.css?v=2">
+<style>
+  .wide { margin: 0; }
+  .wide img { display: block; width: 100%; height: auto; }
+  .browser img { display: block; width: 100%; height: auto; }
+  .shots.four { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .shots.four .shot { max-width: 250px; }
+  .niches { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .niches span { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); font-size: 14px; }
+  @media (max-width: 1000px) { .shots.four { grid-template-columns: repeat(2, 1fr); gap: 40px 24px; } }
+  @media (max-width: 520px) { .shots.four { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo gold" href="../" aria-label="На главную"><img src="../img/logo.svg?v=2" alt="АС" width="57" height="55"></a>
+  <a class="back" href="../#works">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    <span>Все работы</span>
+  </a>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker reveal">Кейс · Упаковка эксперта</p>
+    <h1 class="reveal d1">Как превратить знания эксперта <span class="gold">в продукт, который продаёт</span></h1>
+    <p class="lead reveal d2">Нумеролог хотела зарабатывать на своих знаниях, но не знала, с чего начать. Я исследовала рынок, нашла узкую тему, построила путь клиента от Reels до консультации и сделала прототип мини-приложения в Telegram, где расчёт по дате рождения работает по-настоящему.</p>
+    <dl class="meta reveal d3">
+      <div><dt>Эксперт</dt><dd>Нумеролог, старт с нуля</dd></div>
+      <div><dt>Что сделано</dt><dd>Исследование, стратегия, воронка, контент-план, прототип мини-приложения</dd></div>
+      <div><dt>Срок</dt><dd>1 день от брифа до презентации</dd></div>
+      <div><dt>Подход</dt><dd>ИИ для исследования и вайбкодинг прототипа</dd></div>
+    </dl>
+    <div class="demo-links reveal d3">
+      <a class="demo-link" href="../demo/kod-realizacii/" target="_blank" rel="noopener">Открыть презентацию<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="demo-link" href="../demo/kod-realizacii/prototype/" target="_blank" rel="noopener">Попробовать мини-приложение<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 01</p><h2 class="h2">Задача</h2></div>
+    </div>
+    <div class="task">
+      <p class="quote reveal">Знания есть, клиентов нет. Как сделать так, чтобы за разбор платили, если матрицу бесплатно считает любой бот?<small>Вопрос эксперта</small></p>
+      <div class="reveal d1">
+        <p>С этим сталкивается почти каждый специалист мягкой ниши: нумеролог, астролог, психолог, коуч, нутрициолог. Экспертиза сильная, но <b>продукта нет</b>: непонятно, что продавать, по какой цене и откуда брать людей.</p>
+        <p>Нужен был не «красивый Instagram», а <b>система</b>: о чём говорить, как человек находит эксперта, что получает бесплатно, что покупает первым и как доходит до дорогой консультации.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 02</p><h2 class="h2">Исследование и позиционирование</h2></div>
+      <p>Решения опираются на цифры, а не на ощущения.</p>
+    </div>
+    <article class="part">
+      <div class="part-text reveal">
+        <h3>Сначала рынок, потом идеи</h3>
+        <ul class="ticks">
+          <li>Объём ниши, кто покупает и почём: данные GetCourse и ВЦИОМ за 2025–2026 годы</li>
+          <li>Риски заранее: бесплатные калькуляторы, запрет рекламы в Instagram, правила оплаты в Telegram, законы</li>
+          <li>На каждый риск свой ответ: органика вместо рекламы, VK как запасной канал, два способа оплаты</li>
+          <li>Узкая тема «деньги и реализация» вместо «ещё одной матрицы»</li>
+          <li>Одна фраза позиционирования, портрет клиентки, её слова и тон бренда</li>
+        </ul>
+      </div>
+      <div class="part-media reveal d1">
+        <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Презентация для эксперта</span></div><img src="../img/cases/kod-hero.jpg" alt="Первый экран презентации: заголовок «Как запустить твою нумерологию с нуля» и экраны мини-приложения" width="1440" height="900" loading="lazy"></figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 03</p><h2 class="h2">Лестница продуктов</h2></div>
+      <p>Человек сначала получает пользу бесплатно, потом делает небольшую покупку, а когда начинает доверять, приходит на консультацию.</p>
+    </div>
+    <figure class="wide browser reveal"><div class="browser-bar"><i></i><i></i><i></i><span>Путь клиента</span></div><img src="../img/cases/kod-funnel.jpg" alt="Воронка: Reels бесплатно, подарок в мини-приложении, разбор 690 ₽, прогноз 1 490 ₽, консультация 6 000 ₽, курс позже" width="1440" height="1075" loading="lazy"></figure>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 04</p><h2 class="h2">Мини-приложение в Telegram</h2></div>
+      <p>Рабочий прототип: введите дату рождения, и матрица посчитается по-настоящему. Оплата и запись в нём показаны для наглядности.</p>
+    </div>
+    <div class="shots four">
+      <div class="shot reveal">
+        <figure><img src="../img/cases/kod-welcome.jpg" alt="Экран приветствия мини-приложения" width="410" height="860" loading="lazy"></figure>
+        <figcaption><b>Приветствие</b><span>Лицо эксперта и обещание: денежный код за минуту</span></figcaption>
+      </div>
+      <div class="shot reveal d1">
+        <figure><img src="../img/cases/kod-result.jpg" alt="Экран с матрицей по дате рождения и денежным арканом" width="410" height="860" loading="lazy"></figure>
+        <figcaption><b>Бесплатный разбор</b><span>Настоящий расчёт, подарок за подписку на канал</span></figcaption>
+      </div>
+      <div class="shot reveal d2">
+        <figure><img src="../img/cases/kod-locked.jpg" alt="Экран с закрытыми блоками полного разбора" width="410" height="860" loading="lazy"></figure>
+        <figcaption><b>Закрытые блоки</b><span>Самое интересное открывается в полном разборе</span></figcaption>
+      </div>
+      <div class="shot reveal d3">
+        <figure><img src="../img/cases/kod-shop.jpg" alt="Витрина продуктов с ценами" width="410" height="860" loading="lazy"></figure>
+        <figcaption><b>Витрина</b><span>Открытые цены и запись на консультацию</span></figcaption>
+      </div>
+    </div>
+    <p class="note">Имя на экранах тестовое. Ещё в приложении есть энергия дня, совместимость пары и «пригласи подругу».</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 05</p><h2 class="h2">Контент и экономика</h2></div>
+      <p>Эксперт получает не только идею, но и план на каждый день.</p>
+    </div>
+    <article class="part">
+      <div class="part-text reveal">
+        <h3>Что ещё вошло в упаковку</h3>
+        <ul class="ticks">
+          <li>5 рубрик для Reels, сторис и Telegram-канала с примерами тем</li>
+          <li>Сетка публикаций на первые 2 недели</li>
+          <li>Расчёт выручки на каждую 1 000 бесплатных разборов</li>
+          <li>План на 3 месяца: от первых денег вручную до автоворонки</li>
+          <li>Модель сотрудничества: эксперт отвечает за знания, я за систему</li>
+        </ul>
+      </div>
+      <div class="part-media reveal d1">
+        <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Экономика</span></div><img src="../img/cases/kod-econ.jpg" alt="Пример расчёта: около 97 тысяч рублей с 1 000 бесплатных разборов" width="1440" height="645" loading="lazy"></figure>
+      </div>
+    </article>
+    <p class="note">Конверсии в расчёте - допущения на основе открытых данных рынка, не гарантия дохода.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head reveal">
+      <div><p class="num">/ 06</p><h2 class="h2">Кому подойдёт этот подход</h2></div>
+    </div>
+    <div class="gains">
+      <div class="gain reveal"><em>i.</em><h3>Понятный продукт</h3><p>Знания упакованы в бесплатный подарок, первую покупку и главный продукт.</p></div>
+      <div class="gain reveal d1"><em>ii.</em><h3>Клиенты без рекламы</h3><p>Reels и VK Клипы приводят людей органически, бесплатно и законно.</p></div>
+      <div class="gain reveal d2"><em>iii.</em><h3>Меньше рутины</h3><p>Приложение само дарит разбор, прогревает и продаёт, у эксперта остаётся время на консультации.</p></div>
+      <div class="gain reveal d3"><em>iv.</em><h3>Быстрый старт</h3><p>Первые продажи вручную уже в первый месяц, автоматизация потом.</p></div>
+    </div>
+    <div class="niches reveal"><span>Нумерология</span><span>Астрология</span><span>Таро</span><span>Психология</span><span>Коучинг</span><span>Нутрициология</span><span>Йога и медитации</span><span>Дизайн человека</span></div>
+  </section>
+
+  <section class="final">
+    <h2 class="reveal">Хотите так же <i class="gold">упаковать свои знания</i>?</h2>
+    <p class="reveal d1">Напишите, в какой нише вы работаете. Я отвечу в Telegram и предложу, как собрать продукт, воронку и мини-приложение под вашу экспертизу.</p>
+    <div class="reveal d2">
+      <a class="btn" href="https://t.me/anna_sysoevaaa" target="_blank" rel="noopener">
+        Обсудить проект
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg>
+      </a>
+      <span class="more">или <a href="../demo/kod-realizacii/" target="_blank" rel="noopener">открыть презентацию целиком</a></span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="logo gold" href="../" aria-label="На главную"><img src="../img/logo.svg?v=2" alt="АС" width="57" height="55"></a>
+  <span>© <span id="year"></span> Анна Сысоева · Вайбкодер</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
